@@ -11,3 +11,5 @@ https://azure.microsoft.com/en-us/overview/what-are-private-public-hybrid-clouds
 https://azure.microsoft.com/en-us/global-infrastructure/regions/
 https://docs.microsoft.com/en-us/azure/availability-zones/az-overview
 https://docs.microsoft.com/en-us/azure/azure-resource-manager/resource-group-overview
+https://azure.microsoft.com/en-us/services/virtual-machine-scale-sets/
+https://docs.microsoft.com/en-us/azure/virtual-machine-scale-sets/overview
