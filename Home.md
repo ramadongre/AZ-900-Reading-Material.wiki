@@ -13,3 +13,12 @@ https://docs.microsoft.com/en-us/azure/availability-zones/az-overview
 https://docs.microsoft.com/en-us/azure/azure-resource-manager/resource-group-overview
 https://azure.microsoft.com/en-us/services/virtual-machine-scale-sets/
 https://docs.microsoft.com/en-us/azure/virtual-machine-scale-sets/overview
+https://docs.microsoft.com/en-us/azure/app-service/
+https://docs.microsoft.com/en-us/azure/azure-functions/
+https://docs.microsoft.com/en-us/azure/virtual-network/virtual-networks-overview
+https://docs.microsoft.com/en-us/azure/load-balancer/load-balancer-overview
+https://docs.microsoft.com/en-us/azure/application-gateway/overview
+https://docs.microsoft.com/en-us/azure/vpn-gateway/vpn-gateway-about-vpngateways
+https://en.wikipedia.org/wiki/Web_application_firewall
+https://docs.microsoft.com/en-us/azure/cdn/cdn-overview
+https://docs.microsoft.com/en-us/azure/storage/blobs/storage-blobs-overview
