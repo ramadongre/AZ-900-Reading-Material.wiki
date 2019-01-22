@@ -22,3 +22,12 @@ https://docs.microsoft.com/en-us/azure/vpn-gateway/vpn-gateway-about-vpngateways
 https://en.wikipedia.org/wiki/Web_application_firewall
 https://docs.microsoft.com/en-us/azure/cdn/cdn-overview
 https://docs.microsoft.com/en-us/azure/storage/blobs/storage-blobs-overview
+https://en.wikipedia.org/wiki/Network_address_translation
+https://docs.microsoft.com/en-us/azure/virtual-machines/windows/about-disks-and-vhds
+https://docs.microsoft.com/en-us/azure/storage/files/storage-files-introduction
+https://docs.microsoft.com/en-us/azure/storage/blobs/storage-blob-storage-tiers
+https://docs.microsoft.com/en-us/azure/cosmos-db/introduction
+https://docs.microsoft.com/en-us/azure/sql-database/
+https://docs.microsoft.com/en-us/azure/dms/
+https://docs.microsoft.com/en-us/azure/sql-data-warehouse/sql-data-warehouse-overview-what-is
+
