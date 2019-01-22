@@ -30,4 +30,15 @@ https://docs.microsoft.com/en-us/azure/cosmos-db/introduction
 https://docs.microsoft.com/en-us/azure/sql-database/
 https://docs.microsoft.com/en-us/azure/dms/
 https://docs.microsoft.com/en-us/azure/sql-data-warehouse/sql-data-warehouse-overview-what-is
+https://azure.microsoft.com/en-us/marketplace/faq/
+https://en.wikipedia.org/wiki/Internet_of_things
+https://docs.microsoft.com/en-us/azure/iot-central/overview-iot-central
+https://docs.microsoft.com/en-us/azure/iot-hub/about-iot-hub
+https://searchbusinessanalytics.techtarget.com/definition/big-data-analytics
+https://docs.microsoft.com/en-us/azure/hdinsight/
+https://docs.microsoft.com/en-us/azure/data-lake-analytics/data-lake-analytics-overview
+https://docs.microsoft.com/en-us/azure/machine-learning/service/overview-what-is-azure-ml
+https://docs.microsoft.com/en-us/azure/machine-learning/studio/what-is-ml-studio
+
+
 
