@@ -39,6 +39,12 @@ https://docs.microsoft.com/en-us/azure/hdinsight/
 https://docs.microsoft.com/en-us/azure/data-lake-analytics/data-lake-analytics-overview
 https://docs.microsoft.com/en-us/azure/machine-learning/service/overview-what-is-azure-ml
 https://docs.microsoft.com/en-us/azure/machine-learning/studio/what-is-ml-studio
-
+https://en.wikipedia.org/wiki/Serverless_computing
+https://docs.microsoft.com/en-us/azure/azure-functions/functions-overview
+https://docs.microsoft.com/en-us/azure/logic-apps/logic-apps-overview
+https://docs.microsoft.com/en-us/azure/event-grid/
+https://docs.microsoft.com/en-us/cli/azure/install-azure-cli?view=azure-cli-latest
+https://docs.microsoft.com/en-us/powershell/azure/overview?view=azps-1.1.0
+https://azure.microsoft.com/en-us/features/azure-portal/
 
 
