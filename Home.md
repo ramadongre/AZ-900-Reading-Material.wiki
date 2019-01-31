@@ -96,3 +96,5 @@ https://docs.microsoft.com/en-us/azure/firewall/overview
 
 https://docs.microsoft.com/en-us/azure/virtual-network/ddos-protection-overview
 
+https://docs.microsoft.com/en-us/azure/virtual-network/security-overview
+
