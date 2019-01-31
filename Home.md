@@ -45,6 +45,7 @@ https://docs.microsoft.com/en-us/azure/logic-apps/logic-apps-overview
 https://docs.microsoft.com/en-us/azure/event-grid/
 https://docs.microsoft.com/en-us/cli/azure/install-azure-cli?view=azure-cli-latest
 https://docs.microsoft.com/en-us/powershell/azure/overview?view=azps-1.1.0
+
 https://azure.microsoft.com/en-us/features/azure-portal/
 
 
