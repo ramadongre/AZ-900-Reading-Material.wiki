@@ -92,4 +92,7 @@ https://docs.microsoft.com/en-us/powershell/azure/overview?view=azps-1.1.0
 
 https://azure.microsoft.com/en-us/features/azure-portal/
 
+https://docs.microsoft.com/en-us/azure/firewall/overview
+
+https://docs.microsoft.com/en-us/azure/virtual-network/ddos-protection-overview
 
