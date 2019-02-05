@@ -96,5 +96,25 @@ https://docs.microsoft.com/en-us/azure/firewall/overview
 
 https://docs.microsoft.com/en-us/azure/virtual-network/ddos-protection-overview
 
+https://docs.microsoft.com/en-us/azure/virtual-network/virtual-network-vnet-plan-design-arm
+
+https://docs.microsoft.com/en-us/azure/virtual-network/virtual-networks-overview
+
+https://docs.microsoft.com/en-us/azure/virtual-network/security-overview#application-security-groups
+
 https://docs.microsoft.com/en-us/azure/virtual-network/security-overview
+
+https://docs.microsoft.com/en-us/azure/active-directory/fundamentals/active-directory-whatis
+
+https://docs.microsoft.com/en-us/azure/active-directory/authentication/concept-mfa-howitworks
+
+https://docs.microsoft.com/en-us/azure/security/azure-security
+
+https://docs.microsoft.com/en-us/azure/security-center/security-center-intro
+
+https://docs.microsoft.com/en-us/azure/key-vault/key-vault-whatis
+
+
+
+
 
