@@ -114,6 +114,17 @@ https://docs.microsoft.com/en-us/azure/security-center/security-center-intro
 
 https://docs.microsoft.com/en-us/azure/key-vault/key-vault-whatis
 
+https://docs.microsoft.com/en-us/azure/information-protection/what-is-information-protection
+
+https://docs.microsoft.com/en-us/azure-advanced-threat-protection/what-is-atp
+
+https://docs.microsoft.com/en-us/azure/governance/policy/overview
+
+https://docs.microsoft.com/en-us/azure/governance/policy/overview#initiative-definition
+
+https://docs.microsoft.com/en-us/azure/role-based-access-control/overview
+
+https://docs.microsoft.com/en-us/azure/azure-resource-manager/resource-group-lock-resources
 
 
 
